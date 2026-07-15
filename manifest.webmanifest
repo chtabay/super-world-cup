@@ -1,0 +1,13 @@
+{
+  "name": "Super World Cup",
+  "short_name": "SuperWorldCup",
+  "description": "L'héritier de Nintendo World Cup (NES) — football arcade rétro, jouable sur mobile contre l'IA.",
+  "start_url": ".",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#0a0a1a",
+  "theme_color": "#0a0a1a",
+  "icons": [
+    { "src": "assets/player/idle_south.png", "sizes": "60x60", "type": "image/png" }
+  ]
+}

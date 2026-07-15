@@ -1,0 +1,212 @@
+{
+ "idle": {
+  "south": [
+   "player/idle_south.png"
+  ],
+  "south-west": [
+   "player/idle_south-west.png"
+  ],
+  "west": [
+   "player/idle_west.png"
+  ],
+  "north-west": [
+   "player/idle_north-west.png"
+  ],
+  "north": [
+   "player/idle_north.png"
+  ],
+  "north-east": [
+   "player/idle_north-east.png"
+  ],
+  "east": [
+   "player/idle_east.png"
+  ],
+  "south-east": [
+   "player/idle_south-east.png"
+  ]
+ },
+ "run": {
+  "south": [
+   "player/run_south_0.png",
+   "player/run_south_1.png",
+   "player/run_south_2.png",
+   "player/run_south_3.png",
+   "player/run_south_4.png",
+   "player/run_south_5.png"
+  ],
+  "south-west": [
+   "player/run_south-west_0.png",
+   "player/run_south-west_1.png",
+   "player/run_south-west_2.png",
+   "player/run_south-west_3.png",
+   "player/run_south-west_4.png",
+   "player/run_south-west_5.png"
+  ],
+  "west": [
+   "player/run_west_0.png",
+   "player/run_west_1.png",
+   "player/run_west_2.png",
+   "player/run_west_3.png",
+   "player/run_west_4.png",
+   "player/run_west_5.png"
+  ],
+  "north-west": [
+   "player/run_north-west_0.png",
+   "player/run_north-west_1.png",
+   "player/run_north-west_2.png",
+   "player/run_north-west_3.png",
+   "player/run_north-west_4.png",
+   "player/run_north-west_5.png"
+  ],
+  "north": [
+   "player/run_north_0.png",
+   "player/run_north_1.png",
+   "player/run_north_2.png",
+   "player/run_north_3.png",
+   "player/run_north_4.png",
+   "player/run_north_5.png"
+  ],
+  "north-east": [
+   "player/run_north-east_0.png",
+   "player/run_north-east_1.png",
+   "player/run_north-east_2.png",
+   "player/run_north-east_3.png",
+   "player/run_north-east_4.png",
+   "player/run_north-east_5.png"
+  ],
+  "east": [
+   "player/run_east_0.png",
+   "player/run_east_1.png",
+   "player/run_east_2.png",
+   "player/run_east_3.png",
+   "player/run_east_4.png",
+   "player/run_east_5.png"
+  ],
+  "south-east": [
+   "player/run_south-east_0.png",
+   "player/run_south-east_1.png",
+   "player/run_south-east_2.png",
+   "player/run_south-east_3.png",
+   "player/run_south-east_4.png",
+   "player/run_south-east_5.png"
+  ]
+ },
+ "slide": {
+  "south": [
+   "player/slide_south_0.png",
+   "player/slide_south_1.png",
+   "player/slide_south_2.png",
+   "player/slide_south_3.png",
+   "player/slide_south_4.png",
+   "player/slide_south_5.png"
+  ],
+  "south-west": [
+   "player/slide_south-west_0.png",
+   "player/slide_south-west_1.png",
+   "player/slide_south-west_2.png",
+   "player/slide_south-west_3.png",
+   "player/slide_south-west_4.png",
+   "player/slide_south-west_5.png"
+  ],
+  "west": [
+   "player/slide_west_0.png",
+   "player/slide_west_1.png",
+   "player/slide_west_2.png",
+   "player/slide_west_3.png",
+   "player/slide_west_4.png",
+   "player/slide_west_5.png"
+  ],
+  "north-west": [
+   "player/slide_north-west_0.png",
+   "player/slide_north-west_1.png",
+   "player/slide_north-west_2.png",
+   "player/slide_north-west_3.png",
+   "player/slide_north-west_4.png",
+   "player/slide_north-west_5.png"
+  ],
+  "north": [
+   "player/slide_north_0.png",
+   "player/slide_north_1.png",
+   "player/slide_north_2.png",
+   "player/slide_north_3.png",
+   "player/slide_north_4.png",
+   "player/slide_north_5.png"
+  ],
+  "north-east": [
+   "player/slide_north-east_0.png",
+   "player/slide_north-east_1.png",
+   "player/slide_north-east_2.png",
+   "player/slide_north-east_3.png",
+   "player/slide_north-east_4.png",
+   "player/slide_north-east_5.png"
+  ],
+  "east": [
+   "player/slide_east_0.png",
+   "player/slide_east_1.png",
+   "player/slide_east_2.png",
+   "player/slide_east_3.png",
+   "player/slide_east_4.png",
+   "player/slide_east_5.png"
+  ],
+  "south-east": [
+   "player/slide_south-east_0.png",
+   "player/slide_south-east_1.png",
+   "player/slide_south-east_2.png",
+   "player/slide_south-east_3.png",
+   "player/slide_south-east_4.png",
+   "player/slide_south-east_5.png"
+  ]
+ },
+ "hurt": {
+  "south": [
+   "player/hurt_south.png"
+  ],
+  "south-west": [
+   "player/hurt_south-west.png"
+  ],
+  "west": [
+   "player/hurt_west.png"
+  ],
+  "north-west": [
+   "player/hurt_north-west.png"
+  ],
+  "north": [
+   "player/hurt_north.png"
+  ],
+  "north-east": [
+   "player/hurt_north-east.png"
+  ],
+  "east": [
+   "player/hurt_east.png"
+  ],
+  "south-east": [
+   "player/hurt_south-east.png"
+  ]
+ },
+ "celebrate": {
+  "south": [
+   "player/celebrate_south.png"
+  ],
+  "south-west": [
+   "player/celebrate_south-west.png"
+  ],
+  "west": [
+   "player/celebrate_west.png"
+  ],
+  "north-west": [
+   "player/celebrate_north-west.png"
+  ],
+  "north": [
+   "player/celebrate_north.png"
+  ],
+  "north-east": [
+   "player/celebrate_north-east.png"
+  ],
+  "east": [
+   "player/celebrate_east.png"
+  ],
+  "south-east": [
+   "player/celebrate_south-east.png"
+  ]
+ }
+}
